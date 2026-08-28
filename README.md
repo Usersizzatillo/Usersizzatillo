@@ -1,8 +1,4 @@
 # Usersizzatillo-Usersizzatillo
-Mening GitHub profil sahifam uchun ma'lumotlar
-<p align="center">
-  <img src="./banner.png" alt="Izzatillo — Python Django Backend Developer" width="100%">
-</p>
 
 <h1 align="center">Salom! Men Izzatillo 👋</h1>
 
@@ -71,41 +67,23 @@ Asosan web-ilovalar, REST API'lar, ma'lumotlar bazasi bilan ishlash va autentifi
 ### 🚀 Loyihalar
 
 #### 🏫 8-maktab CRM
-
-Maktab boshqaruv tizimi yo‘nalishidagi CRM loyiha.
-
+Maktab boshqaruv tizimi yo‘nalishidagi CRM loyiha.  
 **Yo‘nalish:** School Management • CRM • Backend
 
----
-
 #### 🧸 O-yinchoq.uz
-
-Onlayn o‘yinchoqlar do‘koni uchun web-loyiha.
-
+Onlayn o‘yinchoqlar do‘koni uchun web-loyiha.  
 **Yo‘nalish:** E-commerce • Web Application • Backend
 
----
-
 #### 🏋️ Fitness Club
-
-Django REST Framework asosida ishlab chiqilgan backend/API loyiha.
-
+Django REST Framework asosida ishlab chiqilgan backend/API loyiha.  
 **Yo‘nalish:** REST API • Authentication • Database
 
----
-
 #### 🛒 Onlayn Market
-
-Onlayn savdo va mahsulotlarni boshqarishga yo‘naltirilgan web-loyiha.
-
+Onlayn savdo va mahsulotlarni boshqarishga yo‘naltirilgan web-loyiha.  
 **Yo‘nalish:** E-commerce • Django • Web Development
 
----
-
 #### 📚 Kutubxona
-
-Kutubxona ma'lumotlarini boshqarish uchun Django loyihasi.
-
+Kutubxona ma'lumotlarini boshqarish uchun Django loyihasi.  
 **Yo‘nalish:** Django • ORM • Database Management
 
 ---
@@ -113,11 +91,11 @@ Kutubxona ma'lumotlarini boshqarish uchun Django loyihasi.
 ### 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Usersizzatillo&show_icons=true&hide_border=true&rank_icon=github" alt="Izzatillo GitHub Stats"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Usersizzatillo&show_icons=true&hide_border=true&theme=radical" alt="Izzatillo GitHub Stats"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Usersizzatillo&layout=compact&hide_border=true" alt="Top Languages"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Usersizzatillo&layout=compact&hide_border=true&theme=radical" alt="Top Languages"/>
 </p>
 
 ---
@@ -126,36 +104,13 @@ Kutubxona ma'lumotlarini boshqarish uchun Django loyihasi.
 
 ```text
 Python
-   ↓
+  ↓
 Django
-   ↓
+  ↓
 Django REST Framework
-   ↓
+  ↓
 REST API
-   ↓
+  ↓
 PostgreSQL
-   ↓
+  ↓
 Production-ready Backend
-```
-
-Men backend dasturlash bo‘yicha bilimlarimni chuqurlashtirib, real loyihalar orqali tajriba orttirishni davom ettiryapman.
-
----
-
-### 🌐 Bog‘lanish
-
-<p align="center">
-  <a href="https://github.com/Usersizzatillo">
-    <img src="https://img.shields.io/badge/GitHub-Usersizzatillo-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
-
----
-
-<p align="center">
-  <b>🚀 Code • Learn • Build • Improve</b>
-</p>
-
-<p align="center">
-  ⭐ Thanks for visiting my profile!
-</p>
