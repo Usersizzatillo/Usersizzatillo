@@ -1,4 +1,4 @@
-# Usersizzatillo-Usersizzatillo
+# Usersizzatillo
 
 <h1 align="center">Salom! Men Izzatillo 👋</h1>
 
