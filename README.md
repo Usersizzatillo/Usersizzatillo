@@ -3,11 +3,21 @@
 <h1 align="center">Salom! Men Izzatillo 👋</h1>
 
 <p align="center">
+  <!-- Bu yerda sizning hozirgi profilingizdagi aylana shakldagi rasmingiz chiqadi -->
+  <img src="https://github.com/Usersizzatillo/Usersizzatillo/assets/users/79869176" alt="Izzatillo Tojiboev" width="200px" height="200px" style="border-radius: 50%;">
+</p>
+
+<p align="center">
   🐍 Python Developer &nbsp;•&nbsp; 🌐 Django Developer &nbsp;•&nbsp; 🔌 REST API Developer
 </p>
 
 <p align="center">
   <b>Backend Development • REST APIs • Web Applications • Database Systems</b>
+</p>
+
+<p align="center">
+  <!-- Bu yerda siz menga yuborgan so'nggi rasmingiz (image_20.png) chiqadi -->
+  <img src="https://raw.githubusercontent.com/Izzatillo-AI-Generator/profile_assets/main/image_20.png" alt="Izzatillo Tojiboev portrait" width="600px">
 </p>
 
 ---
