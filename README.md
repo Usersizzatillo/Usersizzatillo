@@ -161,19 +161,17 @@ Kitoblar va kutubxona ma'lumotlarini boshqarish uchun yaratilgan Django loyihasi
 ---
 
 # 📊 GitHub Statistics
+## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Usersizzatillo&show_icons=true&hide_border=true&theme=transparent" height="180" alt="GitHub Statistics"/>
-
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Usersizzatillo&layout=compact&hide_border=true&theme=transparent" height="180" alt="Top Languages"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Usersizzatillo&show_icons=true&theme=github_dark&hide_border=true" width="48%" alt="GitHub Statistics"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Usersizzatillo&layout=compact&theme=github_dark&hide_border=true" width="48%" alt="Top Languages"/>
 </p>
-
 ---
-
-# 📈 GitHub Activity
+## 📈 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Usersizzatillo&hide_border=true&area=true&theme=github-compact" alt="GitHub Activity Graph"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Usersizzatillo&hide_border=true&area=true&theme=github-compact" width="95%" alt="GitHub Activity Graph"/>
 </p>
 
 ---
