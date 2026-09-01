@@ -1,126 +1,245 @@
-# Izzatillo1515
-
-<h1 align="center">Salom! Men Izzatillo 👋</h1>
+<h1 align="center">👋 Salom, men Izzatillo!</h1>
 
 <p align="center">
-  <!-- Bu yerda sizning hozirgi profilingizdagi aylana shakldagi rasmingiz chiqadi -->
-  <img src="https://github.com/Usersizzatillo/Usersizzatillo/assets/users/79869176" alt="Izzatillo Tojiboev" width="200px" height="200px" style="border-radius: 50%;">
+  <strong>🐍 Python Developer · Django Developer · REST API Developer</strong>
 </p>
 
 <p align="center">
-  🐍 Python Developer &nbsp;•&nbsp; 🌐 Django Developer &nbsp;•&nbsp; 🔌 REST API Developer
+  Backend tizimlar, REST API'lar va ma'lumotlar bazasi bilan ishlashga qiziqaman.
 </p>
 
 <p align="center">
-  <b>Backend Development • REST APIs • Web Applications • Database Systems</b>
-</p>
-
-<p align="center">
-  <!-- Bu yerda siz menga yuborgan so'nggi rasmingiz (image_20.png) chiqadi -->
-  <img src="https://raw.githubusercontent.com/Izzatillo-AI-Generator/profile_assets/main/image_20.png" alt="Izzatillo Tojiboev portrait" width="600px">
+  <a href="https://github.com/Usersizzatillo">
+    <img src="https://img.shields.io/github/followers/Usersizzatillo?label=Followers&style=for-the-badge" alt="GitHub Followers"/>
+  </a>
+  <a href="https://github.com/Usersizzatillo?tab=repositories">
+    <img src="https://img.shields.io/github/stars/Usersizzatillo?style=for-the-badge" alt="GitHub Stars"/>
+  </a>
+  <a href="https://github.com/Usersizzatillo">
+    <img src="https://komarev.com/ghpvc/?username=Usersizzatillo&style=for-the-badge&color=blue" alt="Profile Views"/>
+  </a>
 </p>
 
 ---
 
-### 👨‍💻 Men haqimda
+## 👨‍💻 Men haqimda
 
 Men **Python va Django ekotizimida backend dasturlash** bilan shug‘ullanuvchi dasturchiman.
 
-Asosan web-ilovalar, REST API'lar, ma'lumotlar bazasi bilan ishlash va autentifikatsiya tizimlarini ishlab chiqishga qiziqaman. Loyihalarda kodni tushunarli, amaliy va kengaytirish mumkin bo‘lgan tarzda yozishga e'tibor beraman.
+Asosan web-ilovalar, REST API'lar, autentifikatsiya, ma'lumotlar bazasi va backend arxitekturasini ishlab chiqishga qiziqaman.
 
-🔹 **Backend:** Python va Django yordamida web-ilovalar yaratish
+Loyihalarimda kodning:
 
-🔹 **REST API:** Django REST Framework yordamida API'lar ishlab chiqish
+* ⚡ samarali ishlashi
+* 🧩 tushunarli tuzilishi
+* 🔐 xavfsizligi
+* 📦 kengaytirish imkoniyati
+* 🛠️ production'ga tayyorligi
 
-🔹 **Authentication:** JWT va Django authentication bilan ishlash
-
-🔹 **Database:** PostgreSQL va SQLite bilan ishlash
-
-🔹 **ORM:** Django ORM orqali ma'lumotlar bazasini boshqarish
-
-🔹 **Filtering:** django-filter yordamida API ma'lumotlarini filtrlash
-
-🔹 **Development:** Git va GitHub orqali loyihalarni boshqarish
+ga e'tibor beraman.
 
 ---
 
-### 🚀 Texnologiyalar va vositalar
+## 🛠️ Tech Stack
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" title="Python" alt="Python" width="45" height="45"/>&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/django/django-plain.svg" title="Django" alt="Django" width="45" height="45"/>&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" title="PostgreSQL" alt="PostgreSQL" width="45" height="45"/>&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" title="SQLite" alt="SQLite" width="45" height="45"/>&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" title="Git" alt="Git" width="45" height="45"/>&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" title="GitHub" alt="GitHub" width="45" height="45"/>&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" title="HTML5" alt="HTML5" width="45" height="45"/>&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" title="CSS3" alt="CSS3" width="45" height="45"/>&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" title="JavaScript" alt="JavaScript" width="45" height="45"/>
+### 🐍 Backend
+
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="45" alt="Python"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" width="45" alt="Django"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="45" alt="PostgreSQL"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" width="45" alt="SQLite"/>
 </p>
 
+`Python` · `Django` · `Django REST Framework` · `PostgreSQL` · `SQLite` · `Django ORM` · `REST API` · `JWT`
+
+### ⚛️ Frontend
+
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="45" alt="HTML5"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="45" alt="CSS3"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="45" alt="JavaScript"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="45" alt="React"/>
+</p>
+
+`HTML5` · `CSS3` · `JavaScript` · `React` · `Vite` · `Tailwind CSS`
+
+### 🛠️ Tools & DevOps
+
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="45" alt="Git"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="45" alt="GitHub"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="45" alt="Docker"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="45" alt="Linux"/>
+</p>
+
+`Git` · `GitHub` · `Docker` · `Linux` · `REST Clients`
+
 ---
 
-### 🧠 Asosiy bilimlar
+## 🧠 Asosiy bilimlar
 
 | Yo‘nalish             | Bilim va texnologiyalar                            |
 | :-------------------- | :------------------------------------------------- |
-| **Python**            | Python, OOP, Data Structures, Algorithms           |
-| **Django**            | Django ORM, Models, Views, Templates, Admin        |
-| **REST API**          | Django REST Framework, Serializers, ViewSets, CRUD |
-| **Authentication**    | JWT, Django Authentication                         |
-| **Databases**         | PostgreSQL, SQLite, SQL                            |
-| **Web Development**   | HTML, CSS, JavaScript                              |
-| **Development Tools** | Git, GitHub, Virtual Environments                  |
+| 🐍 **Python**         | Python, OOP, Data Structures, Algorithms           |
+| 🌐 **Django**         | Django ORM, Models, Views, Admin                   |
+| 🔌 **REST API**       | Django REST Framework, Serializers, ViewSets, CRUD |
+| 🔐 **Authentication** | JWT, Django Authentication                         |
+| 🗄️ **Database**      | PostgreSQL, SQLite, SQL                            |
+| 🔎 **Filtering**      | django-filter                                      |
+| ⚛️ **Frontend**       | HTML, CSS, JavaScript, React                       |
+| 🐳 **DevOps**         | Git, GitHub, Docker, Linux                         |
 
 ---
 
-### 🚀 Loyihalar
+# 🚀 Featured Projects
 
-#### 🏫 8-maktab CRM
-Maktab boshqaruv tizimi yo‘nalishidagi CRM loyiha.  
-**Yo‘nalish:** School Management • CRM • Backend
+## 🐟 Zarkend Baliq Xonasi
 
-#### 🧸 O-yinchoq.uz
-Onlayn o‘yinchoqlar do‘koni uchun web-loyiha.  
-**Yo‘nalish:** E-commerce • Web Application • Backend
+Baliqxonalar va baliq taomlari haqidagi ma'lumotlarni foydalanuvchilarga qulay tarzda taqdim etishga yo‘naltirilgan real-world loyiha.
 
-#### 🏋️ Fitness Club
-Django REST Framework asosida ishlab chiqilgan backend/API loyiha.  
-**Yo‘nalish:** REST API • Authentication • Database
+Loyihada baliqxonalar haqida ma'lumot olish, joylashuvni ko‘rish va foydalanuvchi uchun qulay interfeys bilan ishlash imkoniyatlari mavjud.
 
-#### 🛒 Onlayn Market
-Onlayn savdo va mahsulotlarni boshqarishga yo‘naltirilgan web-loyiha.  
-**Yo‘nalish:** E-commerce • Django • Web Development
+**Tech & Direction:**
 
-#### 📚 Kutubxona
-Kutubxona ma'lumotlarini boshqarish uchun Django loyihasi.  
-**Yo‘nalish:** Django • ORM • Database Management
+`Web Application` · `Telegram Bot` · `API` · `Maps` · `Database`
 
 ---
 
-### 📊 GitHub Statistics
+## 🏫 8-Maktab CRM
+
+Maktab boshqaruv jarayonlarini raqamlashtirishga yo‘naltirilgan CRM tizimi.
+
+O‘quvchilar, xodimlar, fanlar, rollar va boshqa maktab boshqaruv jarayonlarini tizimlashtirishga qaratilgan.
+
+**Tech & Direction:**
+
+`CRM` · `School Management` · `Django` · `REST API` · `Database`
+
+---
+
+## 🧸 O-yinchoq.uz
+
+O‘yinchoqlar savdosi uchun ishlab chiqilgan onlayn do‘kon loyihasi.
+
+Mahsulotlar va onlayn savdo jarayonlarini boshqarishga yo‘naltirilgan web-ilova.
+
+**Tech & Direction:**
+
+`E-Commerce` · `Django` · `Web Application` · `Database`
+
+---
+
+## 🏋️ Fitness Club API
+
+Fitness klub uchun abonementlar, foydalanuvchilar va boshqa ma'lumotlarni boshqarishga mo‘ljallangan REST API loyiha.
+
+**Tech & Direction:**
+
+`Django REST Framework` · `REST API` · `JWT` · `PostgreSQL`
+
+---
+
+## 🛒 Onlayn Market
+
+Mahsulotlar va onlayn savdo jarayonlarini boshqarishga yo‘naltirilgan web-loyiha.
+
+**Tech & Direction:**
+
+`E-Commerce` · `Django` · `REST API` · `Database`
+
+---
+
+## 📚 Kutubxona
+
+Kitoblar va kutubxona ma'lumotlarini boshqarish uchun yaratilgan Django loyihasi.
+
+**Tech & Direction:**
+
+`Django` · `ORM` · `CRUD` · `Database`
+
+---
+
+# 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Usersizzatillo&show_icons=true&hide_border=true&theme=radical" alt="Izzatillo GitHub Stats"/>
-</p>
+  <img src="https://github-readme-stats.vercel.app/api?username=Usersizzatillo&show_icons=true&hide_border=true&theme=transparent" height="180" alt="GitHub Statistics"/>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Usersizzatillo&layout=compact&hide_border=true&theme=radical" alt="Top Languages"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Usersizzatillo&layout=compact&hide_border=true&theme=transparent" height="180" alt="Top Languages"/>
 </p>
 
 ---
 
-### 🎯 Hozirgi yo‘nalishim
+# 📈 GitHub Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Usersizzatillo&hide_border=true&area=true&theme=github-compact" alt="GitHub Activity Graph"/>
+</p>
+
+---
+
+# 🎯 Hozirgi fokusim
 
 ```text
-Python
-  ↓
-Django
-  ↓
-Django REST Framework
-  ↓
-REST API
-  ↓
-PostgreSQL
-  ↓
-Production-ready Backend
+🐍 Python
+      ↓
+🌐 Django
+      ↓
+🔌 Django REST Framework
+      ↓
+🚀 REST API
+      ↓
+🗄️ PostgreSQL
+      ↓
+🐳 Docker
+      ↓
+☁️ Deployment
+      ↓
+💻 Production-ready Backend
+```
+
+Hozirgi asosiy maqsadim — **professional backend developer** sifatida real loyihalar yaratish, API arxitekturasini chuqur o‘rganish va production muhitida ishlaydigan tizimlar ishlab chiqish.
+
+---
+
+# 💡 Men yaratishga qiziqadigan loyihalar
+
+```text
+🔌 REST API
+🛒 E-Commerce
+🏫 CRM Systems
+📊 Management Systems
+🔐 Authentication Systems
+🗄️ Database Applications
+🤖 AI-powered Applications
+🗺️ Location-based Services
+📱 Telegram Bots
+```
+
+---
+
+# 🧩 Development Philosophy
+
+> **Clean Code • Simple Architecture • Secure API • Scalable Backend**
+
+Men loyihalarda faqat kod yozish emas, balki foydalanuvchiga real foyda beradigan va kelajakda kengaytirish mumkin bo‘lgan tizim yaratishga e'tibor beraman.
+
+---
+
+# 📫 Connect With Me
+
+<p align="center">
+  <a href="https://github.com/Usersizzatillo">
+    <img src="https://img.shields.io/badge/GitHub-Usersizzatillo-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <strong>🐍 Python bilan g‘oyalarni real loyihalarga aylantiraman.</strong>
+</p>
+
+<p align="center">
+  ⭐ Profilimga tashrif buyurganingiz uchun rahmat!
+</p>
